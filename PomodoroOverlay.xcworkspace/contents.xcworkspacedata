@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:pomodoroProject_app"
+      name = "pomodoroProject_app">
+      <Group
+         location = "group:pomodoroProject_app"
+         name = "pomodoroProject_app">
+         <Group
+            location = "group:UI"
+            name = "UI">
+            <FileRef
+               location = "group:WindowConfigurator.swift">
+            </FileRef>
+            <Group
+               location = "group:Components"
+               name = "Components">
+               <FileRef
+                  location = "group:TogglePill.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Window"
+               name = "Window">
+               <FileRef
+                  location = "group:WindowSizing.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Effects"
+               name = "Effects">
+               <FileRef
+                  location = "group:NSVisualEffectView.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:VisualEffectBlur.swift">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:Core"
+            name = "Core">
+            <Group
+               location = "group:Models"
+               name = "Models">
+               <FileRef
+                  location = "group:FocusSession.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:TimerMode.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:YearSimpleCell.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Services"
+               name = "Services">
+               <FileRef
+                  location = "group:TimerService.swift">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:App"
+            name = "App">
+            <FileRef
+               location = "group:CompositionRoot.swift">
+            </FileRef>
+            <FileRef
+               location = "group:PomodoroOverlayApp.swift">
+            </FileRef>
+            <FileRef
+               location = "group:AppDelegate.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Platform"
+            name = "Platform">
+            <FileRef
+               location = "group:StatusBarController.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Features"
+            name = "Features">
+            <Group
+               location = "group:Insights"
+               name = "Insights">
+               <FileRef
+                  location = "group:InsightsView.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Timer"
+               name = "Timer">
+               <FileRef
+                  location = "group:TodayStrip.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:TimerView.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:TimerViewModel.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:History"
+               name = "History">
+               <FileRef
+                  location = "group:HistoryView.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Visuals"
+               name = "Visuals">
+               <FileRef
+                  location = "group:VisualView.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:Theme.swift">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Overlay"
+               name = "Overlay">
+               <FileRef
+                  location = "group:OverlayView.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:GhostOverlayWindow.swift">
+               </FileRef>
+               <FileRef
+                  location = "group:Untitled.swift">
+               </FileRef>
+            </Group>
+         </Group>
+         <FileRef
+            location = "group:Assets.xcassets">
+         </FileRef>
+         <Group
+            location = "group:Preview Content"
+            name = "Preview Content">
+            <FileRef
+               location = "group:Preview Assets.xcassets">
+            </FileRef>
+         </Group>
+         <FileRef
+            location = "group:pomodoroProject_app.entitlements">
+         </FileRef>
+         <FileRef
+            location = "group:PomodoroOverlayApp.swift">
+         </FileRef>
+         <Group
+            location = "group:Data"
+            name = "Data">
+            <FileRef
+               location = "group:FocusStore.swift">
+            </FileRef>
+         </Group>
+      </Group>
+      <FileRef
+         location = "group:pomodoroProject_app.xcodeproj">
+      </FileRef>
+      <Group
+         location = "group:pomodoroProject_appUITests"
+         name = "pomodoroProject_appUITests">
+         <FileRef
+            location = "group:pomodoroProject_appUITests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:pomodoroProject_appUITestsLaunchTests.swift">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:pomodoroProject_appTests"
+         name = "pomodoroProject_appTests">
+         <FileRef
+            location = "group:pomodoroProject_appTests.swift">
+         </FileRef>
+      </Group>
+   </Group>
+</Workspace>
