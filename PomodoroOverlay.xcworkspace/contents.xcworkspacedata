@@ -5,8 +5,60 @@
       location = "group:pomodoroProject_app"
       name = "pomodoroProject_app">
       <Group
+         location = "group:PomodoroOverlayTests"
+         name = "PomodoroOverlayTests">
+         <FileRef
+            location = "group:TimerServicePauseAccountingTests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:FullCycleTests_RealTime_25min.swift">
+         </FileRef>
+         <FileRef
+            location = "group:TimerServiceLongRunTests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:TimerServicePauseResumeTests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:FullCycleTests_RealTime_WithCounter.swift">
+         </FileRef>
+         <Group
+            location = "group:EndToEnd"
+            name = "EndToEnd">
+            <FileRef
+               location = "group:FullCycleTests.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Timer"
+            name = "Timer">
+            <FileRef
+               location = "group:TimerServiceTests.swift">
+            </FileRef>
+            <FileRef
+               location = "group:TimerViewModelTests.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Helpers"
+            name = "Helpers">
+            <FileRef
+               location = "group:TestsSupport.swift">
+            </FileRef>
+         </Group>
+         <FileRef
+            location = "group:PomodoroOverlayTests.swift">
+         </FileRef>
+      </Group>
+      <Group
          location = "group:pomodoroProject_app"
          name = "pomodoroProject_app">
+         <FileRef
+            location = "group:Assets.xcassets">
+         </FileRef>
+         <FileRef
+            location = "group:LogOpener.swift">
+         </FileRef>
          <Group
             location = "group:UI"
             name = "UI">
@@ -85,6 +137,10 @@
          <Group
             location = "group:Features"
             name = "Features">
+            <FileSystemSynchronizedGroup
+               location = "group:Common"
+               name = "Common">
+            </FileSystemSynchronizedGroup>
             <Group
                location = "group:Insights"
                name = "Insights">
@@ -115,12 +171,6 @@
             <Group
                location = "group:Visuals"
                name = "Visuals">
-               <FileRef
-                  location = "group:VisualView.swift">
-               </FileRef>
-               <FileRef
-                  location = "group:Theme.swift">
-               </FileRef>
             </Group>
             <Group
                location = "group:Overlay"
@@ -136,22 +186,6 @@
                </FileRef>
             </Group>
          </Group>
-         <FileRef
-            location = "group:Assets.xcassets">
-         </FileRef>
-         <Group
-            location = "group:Preview Content"
-            name = "Preview Content">
-            <FileRef
-               location = "group:Preview Assets.xcassets">
-            </FileRef>
-         </Group>
-         <FileRef
-            location = "group:pomodoroProject_app.entitlements">
-         </FileRef>
-         <FileRef
-            location = "group:PomodoroOverlayApp.swift">
-         </FileRef>
          <Group
             location = "group:Data"
             name = "Data">
@@ -172,6 +206,9 @@
          <FileRef
             location = "group:pomodoroProject_appUITestsLaunchTests.swift">
          </FileRef>
+         <FileRef
+            location = "group:WindowSizesUITests 2.swift">
+         </FileRef>
       </Group>
       <Group
          location = "group:pomodoroProject_appTests"
@@ -181,4 +218,7 @@
          </FileRef>
       </Group>
    </Group>
+   <FileRef
+      location = "group:../pomodoroProject_app.xctestplan">
+   </FileRef>
 </Workspace>

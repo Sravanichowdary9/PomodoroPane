@@ -1,10 +1,50 @@
-# Xcode & macOS
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user + build junk
 DerivedData/
 build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+*.xcactivitylog
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods / Carthage (safe to ignore even if unused)
+Pods/
+Carthage/Build/
+
+# Fastlane outputs (optional)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/test_output/
+fastlane/screenshots/**/*.png
+
+# Release artifacts you generate for distribution
 dist/
-*.xcworkspace/xcuserdata/
-*.xcodeproj/project.xcworkspace/xcuserdata/
-*.xcodeproj/xcuserdata/
-*.DS_Store
+*.zip
+*.dmg
+*.pkg
+
+# Logs
+*.log
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Misc
+*.swp
 
 
+# (optional) keep tests out for now
+pomodoroProject_appTests/
+pomodoroProject_appUITests/
+PomodoroOverlayTests/
